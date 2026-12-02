@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iris Kowalski — Product designer and front-end developer</title>
+  <meta name="description" content="Portfolio of Iris Kowalski, product designer and front-end developer focused on accessible, data-rich interfaces.">
+  <link rel="stylesheet" href="">
+  <style>
+    :root {
+      --ink: #1c2434;
+      --muted: #5b6577;
+      --line: #dfe3ea;
+      --accent: #2f6f5f;
+      --accent-soft: #eef5f2;
+      --paper: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    header.site {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .nav {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .hero h1 {
+      font-size: 2.25rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+    }
+
+    .hero .headline {
+      font-size: 1.15rem;
+      color: var(--muted);
+      margin: 0 0 1.25rem;
+      max-width: 40rem;
+    }
+
+    .facts {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 0.35rem 2rem;
+    }
+
+    .facts li { margin: 0; }
+
+    .facts .label {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    section { margin-top: 3rem; }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    ul.skills {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    ul.skills li {
+      background: var(--accent-soft);
+      border: 1px solid #d3e5de;
+      border-radius: 999px;
+      padding: 0.3rem 0.9rem;
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .timeline { list-style: none; margin: 0; padding: 0; }
+
+    .timeline li {
+      margin: 0 0 1.5rem;
+      padding-left: 0.9rem;
+      border-left: 3px solid var(--accent-soft);
+    }
+
+    .timeline li:last-child { margin-bottom: 0; }
+
+    .job-head, .edu-head, .cert-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.25rem 1rem;
+      align-items: baseline;
+    }
+
+    .timeline .title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin: 0;
+    }
+
+    .timeline .dates {
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums;
+      margin: 0;
+    }
+
+    .timeline .sub { color: var(--muted); margin: 0.15rem 0 0; }
+
+    .links-list { list-style: none; margin: 0; padding: 0; }
+    .links-list li { margin: 0 0 0.35rem; }
+
+    footer.site {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 34rem) {
+      .hero h1 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="hero">
+        <h1>Iris Kowalski</h1>
+        <p class="headline">Product designer and front-end developer focused on accessible, data-rich interfaces</p>
+        <ul class="facts">
+          <li>
+            <span class="label">Location</span>
+            Gdańsk, Poland
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <a href="mailto:iris@kowalski.studio">iris@kowalski.studio</a>
+          </li>
+          <li>
+            <span class="label">Availability</span>
+            Open to freelance projects from 2026-03
+          </li>
+        </ul>
+      </div>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <ul class="skills">
+          <li>Accessibility auditing</li>
+          <li>Design systems</li>
+          <li>Figma</li>
+          <li>JavaScript</li>
+          <li>Prototyping</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>User research</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="job-head">
+              <p class="title">Vela Health — Senior Product Designer</p>
+              <p class="dates">2022-05 – Present</p>
+            </div>
+            <p class="sub">Role: Senior Product Designer · Company: Vela Health · Location: Gdańsk, Poland</p>
+          </li>
+          <li>
+            <div class="job-head">
+              <p class="title">Northstar Studio — Product Designer</p>
+              <p class="dates">2019-03 – 2022-04</p>
+            </div>
+            <p class="sub">Role: Product Designer · Company: Northstar Studio · Location: Berlin, Germany</p>
+          </li>
+          <li>
+            <div class="job-head">
+              <p class="title">Koodikoda — Front-End Developer</p>
+              <p class="dates">2017-08 – 2019-02</p>
+            </div>
+            <p class="sub">Role: Front-End Developer · Company: Koodikoda · Location: Tartu, Estonia</p>
+          </li>
+          <li>
+            <div class="job-head">
+              <p class="title">Piksel — Junior Web Developer</p>
+              <p class="dates">2016-06 – 2017-07</p>
+            </div>
+            <p class="sub">Role: Junior Web Developer · Company: Piksel · Location: Tartu, Estonia</p>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ol class="timeline">
+          <li>
+            <div class="edu-head">
+              <p class="title">Estonian Academy of Arts</p>
+              <p class="dates">2014-09 – 2016-05</p>
+            </div>
+            <p class="sub">Degree: MA in Interaction Design</p>
+          </li>
+          <li>
+            <div class="edu-head">
+              <p class="title">University of Tartu</p>
+              <p class="dates">2011-09 – 2014-06</p>
+            </div>
+            <p class="sub">Degree: BSc in Computer Science</p>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications</h2>
+        <ol class="timeline">
+          <li>
+            <div class="cert-head">
+              <p class="title">IAAP Certified Professional in Accessibility Core Competencies</p>
+              <p class="dates">2023</p>
+            </div>
+            <p class="sub">Issuer: International Association of Accessibility Professionals</p>
+          </li>
+          <li>
+            <div class="cert-head">
+              <p class="title">Google Mobile Web Specialist</p>
+              <p class="dates">2018</p>
+            </div>
+            <p class="sub">Issuer: Google</p>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="links-heading">
+        <h2 id="links-heading">Find me online</h2>
+        <ul class="links-list">
+          <li>GitHub: <a href="https://github.com/iriskowalski">https://github.com/iriskowalski</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/iris-kowalski">https://www.linkedin.com/in/iris-kowalski</a></li>
+          <li>Website: <a href="https://kowalski.studio">https://kowalski.studio</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site">
+      <p>Iris Kowalski · Portfolio · <a href="projects.html">View projects</a></p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Iris Kowalski</title>
+  <meta name="description" content="Selected projects by Iris Kowalski, product designer and front-end developer.">
+  <style>
+    :root {
+      --ink: #1c2434;
+      --muted: #5b6577;
+      --line: #dfe3ea;
+      --accent: #2f6f5f;
+      --accent-soft: #eef5f2;
+      --paper: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    header.site {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .nav {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+    }
+
+    .intro { color: var(--muted); margin: 0 0 2.5rem; max-width: 40rem; }
+
+    .project-list { list-style: none; margin: 0; padding: 0; }
+
+    .project {
+      border: 1px solid var(--line);
+      border-radius: 0.6rem;
+      padding: 1.25rem 1.4rem;
+      margin: 0 0 1.25rem;
+    }
+
+    .project-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.25rem 1rem;
+    }
+
+    .project h2 {
+      font-size: 1.2rem;
+      margin: 0;
+    }
+
+    .year {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      margin: 0;
+    }
+
+    .description { margin: 0.5rem 0 0; }
+
+    ul.tech {
+      list-style: none;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    ul.tech li {
+      background: var(--accent-soft);
+      border: 1px solid #d3e5de;
+      border-radius: 999px;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.85rem;
+      margin: 0;
+    }
+
+    .project .url { margin: 0.9rem 0 0; font-size: 0.95rem; }
+
+    footer.site {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 34rem) {
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Projects</h1>
+      <p class="intro">Selected work by Iris Kowalski, product designer and front-end developer focused on accessible, data-rich interfaces.</p>
+
+      <ol class="project-list">
+        <li class="project">
+          <div class="project-head">
+            <h2>Aurora Budget Planner</h2>
+            <p class="year">2025</p>
+          </div>
+          <p class="description">An accessible budgeting dashboard for households on variable incomes.</p>
+          <ul class="tech">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>D3.js</li>
+          </ul>
+          <p class="url">URL: <a href="https://github.com/iriskowalski/aurora-budget">https://github.com/iriskowalski/aurora-budget</a></p>
+        </li>
+
+        <li class="project">
+          <div class="project-head">
+            <h2>Open Clinic Directory</h2>
+            <p class="year">2025</p>
+          </div>
+          <p class="description">A searchable directory of free clinics with offline support.</p>
+          <ul class="tech">
+            <li>React</li>
+            <li>TypeScript</li>
+          </ul>
+          <p class="url">URL: <a href="https://github.com/iriskowalski/open-clinic">https://github.com/iriskowalski/open-clinic</a></p>
+        </li>
+
+        <li class="project">
+          <div class="project-head">
+            <h2>Tactile Design System</h2>
+            <p class="year">2024</p>
+          </div>
+          <p class="description">A WCAG 2.2 component library with more than sixty primitives.</p>
+          <ul class="tech">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Figma</li>
+          </ul>
+          <p class="url">URL: <a href="https://github.com/iriskowalski/tactile-ds">https://github.com/iriskowalski/tactile-ds</a></p>
+        </li>
+
+        <li class="project">
+          <div class="project-head">
+            <h2>Baltic Transit Map</h2>
+            <p class="year">2023</p>
+          </div>
+          <p class="description">An interactive map of ferry and rail connections across the Baltic states.</p>
+          <ul class="tech">
+            <li>D3.js</li>
+            <li>JavaScript</li>
+          </ul>
+          <p class="url">URL: <a href="https://github.com/iriskowalski/baltic-transit">https://github.com/iriskowalski/baltic-transit</a></p>
+        </li>
+
+        <li class="project">
+          <div class="project-head">
+            <h2>Screen Reader Playground</h2>
+            <p class="year">2021</p>
+          </div>
+          <p class="description">A teaching tool that shows how screen readers interpret common HTML patterns.</p>
+          <ul class="tech">
+            <li>JavaScript</li>
+            <li>HTML</li>
+          </ul>
+          <p class="url">URL: <a href="https://github.com/iriskowalski/sr-playground">https://github.com/iriskowalski/sr-playground</a></p>
+        </li>
+      </ol>
+    </main>
+
+    <footer class="site">
+      <p>Iris Kowalski · Portfolio · <a href="index.html">Back to home</a></p>
+    </footer>
+  </div>
+</body>
+</html>
