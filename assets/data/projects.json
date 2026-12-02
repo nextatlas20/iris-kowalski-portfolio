@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Aurora Budget Planner",
+    "year": 2025,
+    "description": "An accessible budgeting dashboard for households on variable incomes.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "D3.js"
+    ],
+    "url": "https://github.com/iriskowalski/aurora-budget"
+  },
+  {
+    "title": "Open Clinic Directory",
+    "year": 2025,
+    "description": "A searchable directory of free clinics with offline support.",
+    "tech": [
+      "React",
+      "TypeScript"
+    ],
+    "url": "https://github.com/iriskowalski/open-clinic"
+  },
+  {
+    "title": "Tactile Design System",
+    "year": 2024,
+    "description": "A WCAG 2.2 component library with more than sixty primitives.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Figma"
+    ],
+    "url": "https://github.com/iriskowalski/tactile-ds"
+  },
+  {
+    "title": "Baltic Transit Map",
+    "year": 2023,
+    "description": "An interactive map of ferry and rail connections across the Baltic states.",
+    "tech": [
+      "D3.js",
+      "JavaScript"
+    ],
+    "url": "https://github.com/iriskowalski/baltic-transit"
+  },
+  {
+    "title": "Screen Reader Playground",
+    "year": 2021,
+    "description": "A teaching tool that shows how screen readers interpret common HTML patterns.",
+    "tech": [
+      "JavaScript",
+      "HTML"
+    ],
+    "url": "https://github.com/iriskowalski/sr-playground"
+  }
+]
