@@ -1,0 +1,78 @@
+{
+  "name": "Iris Kowalski",
+  "headline": "Product designer and front-end developer focused on accessible, data-rich interfaces",
+  "location": "Gdańsk, Poland",
+  "email": "iris@kowalski.studio",
+  "availability": "Open to freelance projects from 2026-03",
+  "links": {
+    "github": "https://github.com/iriskowalski",
+    "linkedin": "https://www.linkedin.com/in/iris-kowalski",
+    "website": "https://kowalski.studio"
+  },
+  "skills": [
+    "Accessibility auditing",
+    "Design systems",
+    "Figma",
+    "JavaScript",
+    "Prototyping",
+    "React",
+    "TypeScript",
+    "User research"
+  ],
+  "experience": [
+    {
+      "company": "Vela Health",
+      "role": "Senior Product Designer",
+      "start": "2022-05",
+      "end": "Present",
+      "location": "Gdańsk, Poland"
+    },
+    {
+      "company": "Northstar Studio",
+      "role": "Product Designer",
+      "start": "2019-03",
+      "end": "2022-04",
+      "location": "Berlin, Germany"
+    },
+    {
+      "company": "Koodikoda",
+      "role": "Front-End Developer",
+      "start": "2017-08",
+      "end": "2019-02",
+      "location": "Tartu, Estonia"
+    },
+    {
+      "company": "Piksel",
+      "role": "Junior Web Developer",
+      "start": "2016-06",
+      "end": "2017-07",
+      "location": "Tartu, Estonia"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Estonian Academy of Arts",
+      "degree": "MA in Interaction Design",
+      "start": "2014-09",
+      "end": "2016-05"
+    },
+    {
+      "institution": "University of Tartu",
+      "degree": "BSc in Computer Science",
+      "start": "2011-09",
+      "end": "2014-06"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "IAAP Certified Professional in Accessibility Core Competencies",
+      "year": 2023,
+      "issuer": "International Association of Accessibility Professionals"
+    },
+    {
+      "name": "Google Mobile Web Specialist",
+      "year": 2018,
+      "issuer": "Google"
+    }
+  ]
+}
